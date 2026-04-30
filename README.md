@@ -1,20 +1,11 @@
+# Terraform AWS Infrastructure with Auto Scaling & Load Balancing
 
-export AWS_ACCESS_KEY_ID=AKIA3AOCW2I6R753UANM
-export AWS_SECRET_ACCESS_KEY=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
-export AWS_DEFAULT_REGION=us-east-1
+This Terraform configuration deploys a highly available and scalable web application infrastructure on AWS, featuring:
 
-docker run -it \
-  -v ${PWD}:/app \
-  -w /app \
-  -e AWS_ACCESS_KEY_ID=$AWS_ACCESS_KEY_ID \
-  -e AWS_SECRET_ACCESS_KEY=$AWS_SECRET_ACCESS_KEY \
-  -e AWS_DEFAULT_REGION=$AWS_DEFAULT_REGION \
-  hashicorp/terraform init
+- **VPC** with public and private subnets across multiple availability zones
+- **Auto Scaling Group** for dynamic EC2 instance management
+- **Application Load Balancer (ALB)** to distribute traffic across instances
+- **Apache Web Server** automatically configured on EC2 instances
+- **Security Groups** with proper network isolation
 
-docker run -it \
-  -v ${PWD}:/app \
-  -w /app \
-  -e AWS_ACCESS_KEY_ID=$AWS_ACCESS_KEY_ID \
-  -e AWS_SECRET_ACCESS_KEY=$AWS_SECRET_ACCESS_KEY \
-  -e AWS_DEFAULT_REGION=$AWS_DEFAULT_REGION \
-  hashicorp/terraform apply -auto-approve
+## Architecture Overview
