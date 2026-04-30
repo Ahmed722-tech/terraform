@@ -7,5 +7,3 @@ This Terraform configuration deploys a highly available and scalable web applica
 - **Application Load Balancer (ALB)** to distribute traffic across instances
 - **Apache Web Server** automatically configured on EC2 instances
 - **Security Groups** with proper network isolation
-
-## Architecture Overview
